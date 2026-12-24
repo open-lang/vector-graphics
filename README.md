@@ -23,7 +23,7 @@ otc add open-lang/vector-graphics
 ```
 
 The package is `vector_graphics`, with an underscore, and needs olang
-1.1.3 or newer.
+1.2.0 or newer.
 
 ## What it has
 
