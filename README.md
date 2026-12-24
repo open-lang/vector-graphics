@@ -37,7 +37,7 @@ The package is `vector_graphics`, with an underscore, and needs olang
 
 ## Status
 
-Version 0.0.1, an early release. The API will change. Stroking to an
+Version 0.0.2, an early release. The API will change. Stroking to an
 outline, boolean operations, and SVG, PDF and PNG files are not built yet.
 Large paths are slow: flattening 10,000 curves takes about 0.2 seconds on
 an M-series Mac.

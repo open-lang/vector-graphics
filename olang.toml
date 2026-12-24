@@ -1,6 +1,6 @@
 [package]
 name = "vector_graphics"
-version = "0.0.1"
+version = "0.0.2"
 authors = []
 license = "MIT"
 olang = "1.2.0"
